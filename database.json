@@ -1,0 +1,26 @@
+{
+    "foods": [
+        {
+            "id": 1,
+            "name": "set manu",
+            "category": "fried rice",
+            "price": 550,
+            "available": 3
+        },
+        {
+            "id": 2,
+            "name": "4 sejon",
+            "category": "pizza",
+            "price": 750,
+            "available": 5
+        },
+        {
+            "id": 3,
+            "name": "4 layer ",
+            "category": "burger",
+            "price": 600,
+            "available": 2
+        }
+    ]
+}
+
